@@ -1,0 +1,8 @@
+[project]
+name = "fastapi-job-application-tracker"
+version = "1.0.0"
+description = "FastAPI + PostgreSQL + Redis job application tracker with a status pipeline, follow-ups, CSV import and a cached summary."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
