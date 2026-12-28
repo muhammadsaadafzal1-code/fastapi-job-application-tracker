@@ -1,0 +1,4 @@
+company,role,location,source,status,applied_date,follow_up_date,notes
+Example Cloud Ltd,Backend Developer,Remote (synthetic sample),Company site,applied,2026-12-01,2026-12-08,Synthetic sample row - not a real application
+Sample ML Studio,Machine Learning Engineer,Lahore (synthetic sample),Referral,screening,2026-12-03,2026-12-10,Synthetic sample row - not a real application
+Demo Data Co,Data Analyst,Remote (synthetic sample),Job board,saved,,,Synthetic sample row - not a real application
